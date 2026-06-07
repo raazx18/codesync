@@ -1,0 +1,164 @@
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: #0a0f1c;
+  color: #e5e7eb;
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  background: rgba(16, 20, 35, 0.7);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 15px;
+  background: linear-gradient(90deg, #6d5efc, #00d4ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.controls,
+.room-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+button {
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: linear-gradient(135deg, #6d5efc, #00d4ff);
+  color: #ffffff !important;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,212,255,0.15);
+}
+
+.room-actions button {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+.room-actions button:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+select {
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.06);
+  color: #ffffff;
+  border: 1px solid rgba(255,255,255,0.15);
+  outline: none;
+}
+
+select option {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.editor-container {
+  flex: 1;
+  background: radial-gradient(circle at top, #0f172a, #05060a);
+  padding: 8px;
+}
+
+.output-container {
+  height: 200px;
+  background: rgba(255,255,255,0.03);
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 10px;
+  font-family: monospace;
+  overflow-y: auto;
+}
+
+.sidebar {
+  width: 240px;
+  background: rgba(255,255,255,0.03);
+  border-right: 1px solid rgba(255,255,255,0.06);
+  padding: 10px;
+}
+
+.file {
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.file:hover {
+  background: rgba(109, 94, 252, 0.15);
+}
+
+.room-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.room-input {
+  padding: 7px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.06);
+  color: #ffffff;
+  outline: none;
+  width: 140px;
+  font-size: 13px;
+}
+
+.room-input::placeholder {
+  color: rgba(255,255,255,0.5);
+}
+
+.room-controls button {
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: linear-gradient(135deg, #6d5efc, #00d4ff);
+  color: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.room-controls button:hover {
+  transform: translateY(-2px);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#6d5efc, #00d4ff);
+  border-radius: 10px;
+}
